@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hunain Ahmed
 
-<!--
-**hunainahmed777/hunainahmed777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI undergraduate | Machine learning evaluation & research engineering**
 
-Here are some ideas to get you started:
+I'm a final-year BS Artificial Intelligence student at Air University, Islamabad. I build machine learning systems and study how evaluation choices affect the conclusions we draw from them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research interests
+
+- Reliable model evaluation and reproducibility
+- Deepfake detection and generalization to unseen generators
+- Model calibration and data leakage
+- Computer vision and applied data analysis
+
+## Public repositories
+
+| Repository | Focus |
+| --- | --- |
+| [Telco Churn Reproduction](https://github.com/hunainahmed777/telco-churn-repro) | Data leakage, calibration and reproducibility across classifiers. Methodology review and reruns in progress. |
+| [Respiratory Signal Classification](https://github.com/hunainahmed777/Respiratory-Abnormality-Detection---Multi-Modal-Physiological-Signal-Analysis) | Physiological signal preprocessing and classifier evaluation on BIDMC data. Validation protocol under review. |
+| [SheAlert](https://github.com/hunainahmed777/SheAlert-Women-Safety-System) | Multimodal safety system; integration and validation work. |
+
+## Technical interests
+
+Python, PyTorch, scikit-learn, NumPy, pandas, FastAPI, SQL, Git and Linux.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/hunain-a-a305512b7/)
+
+Open to machine learning and research engineering internships.
